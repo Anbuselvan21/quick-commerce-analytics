@@ -1,0 +1,501 @@
+product_name,times_ordered,reordered_items,reorder_pct
+Banana,18726,16557,88.4
+"Bag of Organic Bananas",15480,13362,86.3
+"Organic Strawberries",10894,8603,79.0
+"Organic Baby Spinach",9784,8055,82.3
+"Large Lemon",8135,5923,72.8
+"Organic Avocado",7409,6226,84.0
+"Organic Hass Avocado",7293,6042,82.8
+Strawberries,6494,4786,73.7
+Limes,6033,4234,70.2
+"Organic Raspberries",5546,4279,77.2
+"Organic Blueberries",4966,3384,68.1
+"Organic Whole Milk",4908,4174,85.0
+"Organic Cucumber",4613,3007,65.2
+"Organic Zucchini",4589,3266,71.2
+"Organic Yellow Onion",4290,3094,72.1
+"Organic Garlic",4158,3041,73.1
+"Seedless Red Grapes",4059,2869,70.7
+Asparagus,3868,2457,63.5
+"Organic Grape Tomatoes",3823,2727,71.3
+"Organic Red Onion",3818,2428,63.6
+"Yellow Onions",3762,2548,67.7
+"Organic Baby Carrots",3597,2479,68.9
+"Honeycrisp Apple",3551,2655,74.8
+"Organic Cilantro",3526,2308,65.5
+"Organic Lemon",3505,2510,71.6
+"Sparkling Water Grapefruit",3359,2662,79.2
+Raspberries,3279,2328,71.0
+"Organic Fuji Apple",3257,2426,74.5
+"Small Hass Avocado",3103,2189,70.5
+"Broccoli Crown",2932,1671,57.0
+"Organic Baby Arugula",2923,2071,70.9
+"Red Peppers",2905,1760,60.6
+"Organic Large Extra Fancy Fuji Apple",2891,2288,79.1
+"Original Hummus",2858,2220,77.7
+"Organic Blackberries",2843,1843,64.8
+"Organic Gala Apples",2809,2100,74.8
+"Fresh Cauliflower",2651,1819,68.6
+"Organic Half & Half",2646,2129,80.5
+"Michigan Organic Kale",2627,1944,74.0
+"Organic Small Bunch Celery",2623,1650,62.9
+"Organic Garnet Sweet Potato (Yam)",2568,1679,65.4
+"Organic Tomato Cluster",2538,1722,67.8
+"Green Bell Pepper",2521,1493,59.2
+Carrots,2497,1643,65.8
+"Organic Peeled Whole Baby Carrots",2460,1666,67.7
+"Half & Half",2424,1898,78.3
+"Cucumber Kirby",2413,1709,70.8
+"Organic Italian Parsley Bunch",2400,1503,62.6
+"Organic Red Bell Pepper",2393,1599,66.8
+BLUEBERRIES,2342,1415,60.4
+"Organic Granny Smith Apple",2337,1725,73.8
+"Organic Banana",2332,1329,57.0
+"100% Whole Wheat Bread",2298,1752,76.2
+"Hass Avocados",2276,1773,77.9
+"Apple Honeycrisp Organic",2252,1624,72.1
+"Red Vine Tomato",2234,1484,66.4
+"Spring Water",2225,1834,82.4
+"Organic Unsweetened Almond Milk",2176,1683,77.3
+"Unsweetened Almondmilk",2169,1615,74.5
+"Boneless Skinless Chicken Breasts",2088,1510,72.3
+"Extra Virgin Olive Oil",2068,1030,49.8
+"Organic Ginger Root",2007,1241,61.8
+"Organic Whole String Cheese",1993,1565,78.5
+"Organic Navel Orange",1980,1288,65.1
+"Lime Sparkling Water",1966,1476,75.1
+"Roma Tomato",1953,1323,67.7
+"Bunched Cilantro",1920,1142,59.5
+Garlic,1920,1190,62.0
+"Jalapeno Peppers",1899,1181,62.2
+"Large Alfresco Eggs",1898,1500,79.0
+"Organic D'Anjou Pears",1893,1308,69.1
+"Organic Kiwi",1880,1391,74.0
+"Orange Bell Pepper",1864,1188,63.7
+"Sparkling Natural Mineral Water",1803,1348,74.8
+"Uncured Genoa Salami",1788,1179,65.9
+"Organic Grade A Free Range Large Brown Eggs",1767,1362,77.1
+"Organic Lacinato (Dinosaur) Kale",1761,1312,74.5
+"Organic Carrot Bunch",1742,1034,59.4
+"Grated Parmesan",1694,1067,63.0
+"Organic Broccoli",1653,1171,70.8
+"Hass Avocado",1633,955,58.5
+"Organic Black Beans",1576,1004,63.7
+"2% Reduced Fat Milk",1540,1248,81.0
+"Organic Reduced Fat 2% Milk",1535,1276,83.1
+"Grape White/Green Seedless",1527,1069,70.0
+Soda,1507,1221,81.0
+"Red Raspberries",1493,1014,67.9
+"Clementines, Bag",1478,954,64.5
+"Pure Irish Butter",1476,1018,69.0
+"Red Onion",1468,925,63.0
+"Unsweetened Original Almond Breeze Almond Milk",1465,1085,74.1
+"Feta Cheese Crumbles",1449,858,59.2
+"Green Onions",1445,802,55.5
+"Unsalted Butter",1435,848,59.1
+"Sparkling Lemon Water",1423,1076,75.6
+"Russet Potato",1418,804,56.7
+"Granny Smith Apples",1379,941,68.2
+"Organic Spring Mix",1362,895,65.7
+"Organic Broccoli Florets",1361,902,66.3
+"Organic Baby Broccoli",1351,847,62.7
+Clementines,1351,1004,74.3
+"Organic Sticks Low Moisture Part Skim Mozzarella String Cheese",1342,987,73.5
+"Whole Milk",1335,1088,81.5
+"Shredded Parmesan",1324,888,67.1
+"100% Raw Coconut Water",1298,1027,79.1
+"Fresh Ginger Root",1284,661,51.5
+"Vanilla Almond Breeze Almond Milk",1277,977,76.5
+"Sharp Cheddar Cheese",1262,828,65.6
+"No Salt Added Black Beans",1250,753,60.2
+"Unsweetened Vanilla Almond Milk",1248,816,65.4
+"Organic Basil",1222,621,50.8
+"Organic Roma Tomato",1221,806,66.0
+"Fat Free Milk",1220,972,79.7
+"Honey Nut Cheerios",1218,703,57.7
+Cantaloupe,1215,741,61.0
+"Organic Whole Strawberries",1213,818,67.4
+"Bartlett Pears",1207,799,66.2
+"Organic Reduced Fat Milk",1206,1056,87.6
+"Organic Extra Firm Tofu",1186,844,71.2
+"100% Recycled Paper Towels",1183,732,61.9
+"Organic Russet Potato",1174,720,61.3
+"Yellow Bell Pepper",1166,670,57.5
+"Green Beans",1160,697,60.1
+"Organic Romaine Lettuce",1154,750,65.0
+"Organic Romaine",1152,644,55.9
+"Brussels Sprouts",1149,650,56.6
+"Baby Spinach",1147,734,64.0
+"Organic Garbanzo Beans",1141,706,61.9
+"Organic Large Brown Grade AA Cage Free Eggs",1137,922,81.1
+"Italian Sparkling Mineral Water",1132,946,83.6
+"Pure Sparkling Water",1125,947,84.2
+"Organic Roasted Turkey Breast",1123,731,65.1
+"Whipped Cream Cheese",1078,772,71.6
+Blackberries,1077,710,65.9
+"Pineapple Chunks",1077,639,59.3
+"Frozen Organic Wild Blueberries",1065,688,64.6
+"Organic Celery Hearts",1062,569,53.6
+"Original Orange Juice",1054,662,62.8
+"Organic Large Grade AA Brown Eggs",1052,812,77.2
+"Organic Sour Cream",1047,626,59.8
+"Total 0% Greek Yogurt",1046,758,72.5
+"Organic Coconut Milk",1045,565,54.1
+"Organic Red Radish, Bunch",1041,685,65.8
+"Shredded Mild Cheddar Cheese",1036,637,61.5
+"Cherubs Heavenly Salad Tomatoes",1024,701,68.5
+"Sour Cream",1022,605,59.2
+"Total 0% Nonfat Greek Yogurt",993,691,69.6
+"Lightly Salted Baked Snap Pea Crisps",991,640,64.6
+"Creamy Peanut Butter",991,544,54.9
+"Romaine Hearts",988,594,60.1
+"Organic Bartlett Pear",980,686,70.0
+"Total 2% with Strawberry Lowfat Greek Strained Yogurt",973,737,75.7
+"Gala Apples",959,601,62.7
+"Ground Turkey Breast",958,664,69.3
+"Total Greek Strained Yogurt",951,683,71.8
+"Natural Spring Water",950,721,75.9
+"Shredded Mozzarella",944,526,55.7
+"Organic Bell Pepper",943,552,58.5
+"Boneless Skinless Chicken Breast",943,630,66.8
+"Organic Bread with 21 Whole Grains",938,675,72.0
+"Organic 2% Reduced Fat Milk",931,709,76.2
+"Roasted Turkey Breast",928,529,57.0
+"Organic Hothouse Cucumbers",926,630,68.0
+"Sweet Onion",916,487,53.2
+"Organic Baby Rainbow Carrots",914,543,59.4
+"Peach Pear Flavored Sparkling Water",899,644,71.6
+"Oven Roasted Turkey Breast",897,584,65.1
+Spinach,878,550,62.6
+"Heavy Whipping Cream",878,443,50.5
+"Organic Grade A Large Brown Eggs",874,565,64.6
+"White Onion",873,509,58.3
+"Organic Heavy Whipping Cream",866,527,60.9
+"Organic Milk",858,691,80.5
+"Organic Raw Kombucha Gingerade",855,644,75.3
+"Watermelon Chunks",854,634,74.2
+"Organic Jalapeno Pepper",850,535,62.9
+"Organic White Onions",850,549,64.6
+"Creamy Almond Butter",850,486,57.2
+"Electrolyte Enhanced Water",847,653,77.1
+"Large Grapefruit",845,502,59.4
+"Organic Diced Tomatoes",837,465,55.6
+"Uncured Hickory Smoked Sunday Bacon",835,508,60.8
+"Organic Egg Whites",834,627,75.2
+"Organic Shredded Carrots",830,546,65.8
+"Organic Riced Cauliflower",823,393,47.8
+"Sustainably Soft Bath Tissue",821,506,61.6
+"Original No Pulp 100% Florida Orange Juice",819,545,66.5
+"Organic Fat Free Milk",811,705,86.9
+"Total 2% All Natural Greek Strained Yogurt with Honey",810,589,72.7
+"Salted Butter",808,513,63.5
+"Organic Broccoli Crowns",804,525,65.3
+"Medium Navel Orange",796,460,57.8
+"Distilled Water",793,563,71.0
+"Roasted Red Pepper Hummus",791,420,53.1
+Lemonade,791,555,70.2
+"Organic Green Cabbage",785,418,53.2
+Shallot,778,404,51.9
+"Organic Spring Mix Salad",777,507,65.3
+"English Seedless Cucumber",773,420,54.3
+"Organic Snipped Green Beans",772,515,66.7
+"Organic Tomato Basil Pasta Sauce",772,431,55.8
+"Organic Large Grade A Brown Eggs",769,555,72.2
+"Organic Leek",764,423,55.4
+"Reduced Fat 2% Milk",763,585,76.7
+"Organic Creamy Peanut Butter",760,405,53.3
+"Vanilla Skyr Nonfat Yogurt",757,519,68.6
+"Marinara Sauce",754,504,66.8
+"Super Spinach! Baby Spinach, Baby Bok Choy, Sweet Baby Kale",754,427,56.6
+"Organic Frozen Peas",753,451,59.9
+"Pretzel Crisps Original Deli Style Pretzel Crackers",753,462,61.4
+"Organic Old Fashioned Rolled Oats",747,404,54.1
+"Mango Chunks",746,438,58.7
+"Organic Unsalted Butter",743,421,56.7
+"Organic Mint",742,379,51.1
+"Sourdough Bread",738,524,71.0
+"Unsalted Pure Irish Butter",736,491,66.7
+"Black Beans",734,411,56.0
+"YoKids Squeezers Organic Low-Fat Yogurt, Strawberry",733,549,74.9
+"Organic Cripps Pink Apples",730,487,66.7
+"Organic Large Green Asparagus",730,411,56.3
+"Pure Coconut Water",729,469,64.3
+"Iceberg Lettuce",728,393,54.0
+"Organic Medium Salsa",723,380,52.6
+"Organic Butternut Squash",715,327,45.7
+"Sparkling Water Berry",714,509,71.3
+"Macaroni & Cheese",712,512,71.9
+"Organic Baby Spinach Salad",710,532,74.9
+"Vine Ripe Tomatoes",708,461,65.1
+"Sea Salt Pita Chips",707,440,62.2
+"Organic Tomato Paste",707,328,46.4
+"Organic Bosc Pear",706,504,71.4
+"Icelandic Style Skyr Blueberry Non-fat Yogurt",705,530,75.2
+"Organic Yams",704,408,58.0
+"Basil Pesto",699,333,47.6
+"Ezekiel 4:9 Bread Organic Sprouted Whole Grain",698,442,63.3
+"Organic American Cheese Singles",696,509,73.1
+"Classic Hummus",694,357,51.4
+"Seedless Cucumbers",693,511,73.7
+"Organic Yellow Peaches",692,333,48.1
+"Cage Free Brown Eggs-Large, Grade A",690,470,68.1
+Water,689,489,71.0
+"Frozen Broccoli Florets",687,465,67.7
+"2% Reduced Fat Organic Milk",686,525,76.5
+"Celery Hearts",686,397,57.9
+"Sparkling Mineral Water",686,557,81.2
+"Original Veggie Straws",684,470,68.7
+"Sparkling Water",673,498,74.0
+"Honeycrisp Apples",670,472,70.4
+"Original Nooks & Crannies English Muffins",669,437,65.3
+"Berry Medley",667,388,58.2
+"Organic Thyme",665,291,43.8
+"Organic Mexican Blend Finely Shredded Cheese",664,421,63.4
+"Globe Eggplant",663,391,59.0
+"Total 0% Nonfat Plain Greek Yogurt",660,397,60.2
+"Flat Parsley, Bunch",658,322,48.9
+"Sugar Snap Peas",657,344,52.4
+Guacamole,654,445,68.0
+"Dressing, Jersey Sweet Onion, Calorie Free",653,289,44.3
+"Orange Sparkling Water",651,498,76.5
+"Organic AppleApple",651,450,69.1
+"Total 2% Greek Strained Yogurt with Cherry 5.3 oz",648,492,75.9
+"Total 2% Lowfat Greek Strained Yogurt With Blueberry",647,499,77.1
+"Grade A Large White Eggs",647,450,69.6
+"Air Chilled Organic Boneless Skinless Chicken Breasts",646,464,71.8
+"Fridge Pack Cola",645,479,74.3
+"Trilogy Kombucha Drink",644,497,77.2
+"Total 2% Lowfat Greek Strained Yogurt with Peach",644,506,78.6
+"Super Greens Salad",644,401,62.3
+"85% Lean Ground Beef",642,430,67.0
+"Organic Bunch Beets",641,350,54.6
+Spaghetti,640,367,57.3
+"Total 2% All Natural Plain Greek Yogurt",638,414,64.9
+"Organic Tortilla Chips",637,410,64.4
+"Chocolate Ice Cream",635,370,58.3
+"XL Emerald White Seedless Grapes",635,395,62.2
+"Ginger Ale",634,345,54.4
+"Asparation/Broccolini/Baby Broccoli",633,356,56.2
+"Baby Cucumbers",632,519,82.1
+"Organic Dill",631,314,49.8
+"Grapefruit Sparkling Water",630,485,77.0
+"Diced Tomatoes",628,289,46.0
+"Total 2% Lowfat Plain Greek Yogurt",628,392,62.4
+"Tomato Ketchup",625,262,41.9
+"European Cucumber",625,436,69.8
+"Organic Romaine Hearts",624,292,46.8
+"Lemon Hummus",622,469,75.4
+"Strawberry Preserves",622,319,51.3
+"Organic Extra Virgin Olive Oil",620,355,57.3
+"Organic Large Brown Eggs",619,481,77.7
+"Organic Baby Kale",619,419,67.7
+"Toasted Coconut Almondmilk Blend",618,426,68.9
+"Kale Greens",616,367,59.6
+"Romaine Lettuce",615,298,48.5
+"Chocolate Chip Cookies",614,345,56.2
+"Organic Ketchup",610,258,42.3
+"Packaged Grape Tomatoes",610,482,79.0
+"Blood Oranges",610,288,47.2
+"Corn Tortillas",609,293,48.1
+"Organic Rainbow Carrots",607,322,53.0
+"Organic Turkey Bacon",603,390,64.7
+"Raisin Bran Cereal",600,368,61.3
+"Green Seedless Grapes",599,361,60.3
+"Organic Green Leaf Lettuce",598,350,58.5
+"Sea Salt & Vinegar Potato Chips",597,384,64.3
+"Citrus Mandarins Organic",593,204,34.4
+"Organic Whole Kernel Sweet Corn No Salt Added",592,318,53.7
+"Organic Shredded Mozzarella",592,368,62.2
+"Sweet Kale Salad Mix",591,467,79.0
+"Organic Red Cabbage",590,302,51.2
+Cereal,590,381,64.6
+"Organic Green Seedless Grapes",590,322,54.6
+"Organic Iceberg Lettuce",587,327,55.7
+"Organic Salted Butter",586,373,63.7
+"Organic Tomato Sauce",584,269,46.1
+"Orange Juice",581,451,77.6
+"Italian Extra Virgin Olive Oil",579,264,45.6
+Cauliflower,578,219,37.9
+"Non Fat Raspberry Yogurt",576,432,75.0
+"2% Reduced Fat DHA Omega-3 Reduced Fat Milk",575,480,83.5
+"Milk, Organic, Vitamin D",572,497,86.9
+"Organic Brown Rice",572,331,57.9
+"Chicken & Maple Breakfast Sausage",570,404,70.9
+"Goat Cheese Crumbles",568,325,57.2
+"Organic Whipped Naturally Buttery Spread",567,306,54.0
+Cola,565,404,71.5
+"Original Pure Creamy Almond Milk",564,398,70.6
+"Mini Original Babybel Cheese",564,390,69.1
+"Green Tea with Ginseng and Honey",562,312,55.5
+"Organic Extra Large Grade AA Brown Eggs",562,408,72.6
+"Natural Artesian Water",554,435,78.5
+"Natural Chicken & Sage Breakfast Sausage",554,401,72.4
+"Red Seedless Grapes",554,301,54.3
+"Whole Milk Plain Yogurt",554,406,73.3
+"100 Calorie  Per Bag Popcorn",552,348,63.0
+"Baked Aged White Cheddar Rice and Corn Puffs",546,356,65.2
+"Organic 21 Grain Thin Sliced Bread",546,362,66.3
+"Organic Unsweetened Vanilla Almond Milk",544,447,82.2
+"Pure & Natural Sour Cream",543,277,51.0
+"Tilapia Filet",543,342,63.0
+"Sinfully Sweet Campari Tomatoes",542,380,70.1
+"Tomato Sauce",542,268,49.4
+"Roasted Pine Nut Hummus",540,349,64.6
+"Grade A Large Eggs Cage Free Omega 3",540,340,63.0
+"Organic Cheese Frozen Pizza",538,383,71.2
+"Organic Low Sodium Chicken Broth",536,267,49.8
+"Rainbow Bell Peppers",536,402,75.0
+"Trail Mix",533,419,78.6
+"Total 2% All Natural Low Fat 2% Milkfat Greek Strained Yogurt",531,370,69.7
+"Organic Free Range Chicken Broth",527,257,48.8
+"Red Potatoes",525,240,45.7
+"Pita Chips Simply Naked",524,268,51.1
+"Purified Water",524,411,78.4
+"Organic Whole Milk with DHA Omega-3",523,439,83.9
+"Organic Sunday Bacon",521,314,60.3
+"Mild Salsa",521,261,50.1
+"Blackberry Cucumber Sparkling Water",518,347,67.0
+"Organic English Cucumber",518,254,49.0
+"Organic Plain Greek Whole Milk Yogurt",518,359,69.3
+"Original Whipped Cream Cheese",516,313,60.7
+"Vanilla Unsweetened Almond Milk",516,332,64.3
+"Skim Milk",515,416,80.8
+"Organic Thompson Seedless Raisins",513,308,60.0
+"Sea Salt Potato Chips",511,323,63.2
+"Marinara Pasta Sauce",511,284,55.6
+Mint,510,199,39.0
+"Organic Chicken Stock",508,256,50.4
+"Uncured Slow Cooked Ham",508,341,67.1
+"Strawberry Rhubarb Yoghurt",507,275,54.2
+"Blueberry Yoghurt",506,299,59.1
+"Tomato Paste",503,183,36.4
+"Cran Raspberry Sparkling Water",503,328,65.2
+"Organic Red Delicious Apple",501,335,66.9
+"Light Brown Sugar",499,143,28.7
+"Whole Wheat Bread",498,347,69.7
+"Boomchickapop Sea Salt Popcorn",497,313,63.0
+"Green Peas",497,269,54.1
+"Original Semisoft Cheese",496,299,60.3
+"Organic Uncured Sliced Black Forest Ham",495,277,56.0
+"Original Hot Sauce",495,212,42.8
+"Salted Tub of Butter",495,316,63.8
+"Hint Of Sea Salt Almond Nut Thins",494,360,72.9
+"White Corn",494,269,54.5
+"Red Leaf Lettuce",493,309,62.7
+"Coke Classic",493,354,71.8
+"Gluten Free Whole Grain Bread",492,324,65.9
+"Mixed Fruit Fruit Snacks",489,343,70.1
+"Mandarin Oranges",489,293,59.9
+"Reduced Fat Milk 100% Lactose Free",488,382,78.3
+"Real Mayonnaise",488,240,49.2
+"Organic Orange Bell Pepper",487,288,59.1
+"Plain Greek Yogurt",486,352,72.4
+"Crushed Tomatoes",485,243,50.1
+"Organic Chicken & Apple Sausage",484,341,70.5
+"Organic Lowfat 1% Milk",483,426,88.2
+"Passionfruit Sparkling Water",483,337,69.8
+"Organic Whole Grassmilk Milk",480,388,80.8
+"Organic Whole Cashews",476,283,59.5
+"Organic Spinach Bunch",475,277,58.3
+"Organic Summer Strawberry Bunny Fruit Snacks",475,299,62.9
+"I Heart Baby Kale",475,271,57.1
+"Organic Bunny Fruit Snacks Berry Patch",475,292,61.5
+"Organic Blue Corn Tortilla Chips",473,300,63.4
+"Thin Crust Pepperoni Pizza",473,318,67.2
+Lime,472,231,48.9
+"Super Soft Taco Flour Tortillas",471,253,53.7
+"Eggo Homestyle Waffles",470,315,67.0
+"Vitamin D Organic Whole Milk",468,330,70.5
+"Kiwi Sandia Sparkling Water",465,296,63.7
+"Colby Cheese Sticks",465,341,73.3
+"Organic Apple Juice",462,330,71.4
+"Medium Cheddar Cheese Block",462,306,66.2
+"1% Lowfat Milk",461,405,87.9
+"Almonds & Sea Salt in Dark Chocolate",461,326,70.7
+"Cinnamon Rolls With Icing",461,296,64.2
+"Organic Strawberry Fruit Spread",460,252,54.8
+"Lemon Sparkling Water",460,319,69.3
+"YoKids Blueberry & Strawberry/Vanilla Yogurt",459,313,68.2
+"Baby Arugula",459,278,60.6
+"Almond Breeze Original Almond Milk",459,336,73.2
+"Vanilla Pure Almond Milk",458,307,67.0
+"Cage Free Large White Eggs",458,348,76.0
+"Organic Roasted Sliced Chicken Breast",457,302,66.1
+"Naturals Chicken Nuggets",453,299,66.0
+"Natural Premium Coconut Water",452,285,63.1
+"Kids Organic Chocolate Chip ZBars",451,322,71.4
+"Organic Chicken Strips",451,317,70.3
+"Organic Chicken Broth",450,240,53.3
+"Organic Italian Salad",450,288,64.0
+"Fresh Mozzarella Ball",450,237,52.7
+"Macaroni Shells & White Cheddar Cheese",448,249,55.6
+"Whole Almonds",448,278,62.1
+"Dried Mango",446,320,71.7
+"Lemon Yogurt",445,284,63.8
+"Organic Cauliflower",444,210,47.3
+"Orange Calcium & Vitamin D Pulp Free",444,290,65.3
+"Chopped Walnuts",444,163,36.7
+"Smoked Turkey Breast Slices",444,255,57.4
+"Vanilla Ice Cream",443,229,51.7
+"Plain Bagels",443,282,63.7
+"Organic Strawberry Smoothie",443,356,80.4
+"Sweet Potatoes",443,249,56.2
+"Serrano Chile Peppers",442,234,52.9
+"Organic Chopped Spinach",441,251,56.9
+"Total 0% Raspberry Yogurt",441,323,73.2
+"Alpine Spring Water",441,345,78.2
+"Raspberry Preserves",438,204,46.6
+"Crackers Cheddar Bunnies Snack Packs",437,271,62.0
+"Yogurt, Strained Low-Fat, Coconut",437,312,71.4
+"ALMONDBREEZE UNSWEETENED",436,263,60.3
+"Apple Cider Vinegar",433,134,30.9
+"Organic Baby Kale Mix",433,242,55.9
+"Shredded Sharp Cheddar Cheese",433,236,54.5
+"Reduced Fat Milk",432,283,65.5
+"Spaghetti Pasta",430,199,46.3
+"Honeydew Melon",430,245,57.0
+"Oven Roasted Turkey",429,313,73.0
+"Garlic & Fine Herbs Gournay Cheese",429,219,51.0
+"Organic Good Seed Bread",428,303,70.8
+"Organic Butterhead (Boston, Butter, Bibb) Lettuce",428,206,48.1
+"Organic Plain Whole Milk Yogurt",428,329,76.9
+"No Pulp Calcium & Vitamin D Pure Orange Juice",428,282,65.9
+"Natural Artisan Water",428,318,74.3
+"Boneless Skinless Chicken Thighs",426,256,60.1
+"Cream Cheese Spread",423,264,62.4
+"Organic Vegetable Broth",423,208,49.2
+"Organic Fuji Apples",421,283,67.2
+"Organic Multigrain Waffles",421,296,70.3
+"Butternut Squash",421,187,44.4
+"Penne Rigate",420,253,60.2
+"Organic Medjool Dates",420,239,56.9
+"Non Fat Acai & Mixed Berries Yogurt",420,255,60.7
+"Dairy Free Unsweetened Coconut Milk",419,184,43.9
+"Chocolate Chip Cookie Dough Ice Cream",418,198,47.4
+"Organic Whole Grain Wheat English Muffins",417,295,70.7
+"Organic Simply Naked Pita Chips",416,267,64.2
+"Organic Original Hommus",416,290,69.7
+"Curate Cherry Lime Sparkling Water",415,290,69.9
+"Coconut Water",414,261,63.0
+"0% Greek Strained Yogurt",413,329,79.7
+Kiwi,412,221,53.6
+"Organic Low Sodium Vegetable Broth",412,186,45.1
+"Organic Red Potato",411,197,47.9
+"Organic 1% Low Fat Milk",409,342,83.6
+"Organic Macaroni Shells & Real Aged Cheddar",409,235,57.5
+"Sliced Black Olives",409,249,60.9
+"Organic Dark Chocolate Peanut Butter Cups",408,263,64.5
+"Aluminum Foil",407,105,25.8
+"Sweet Potato Yam",407,220,54.1
+"Organic Raw Unfiltered Apple Cider Vinegar",407,112,27.5
+"Taco Seasoning",405,229,56.5
+"Organic Kale Greens",401,255,63.6
+"Seedless Small Watermelon",401,188,46.9
+"Organic Dijon Mustard",400,110,27.5
+"Organic Whole Wheat Bread",400,281,70.3
+"Sliced White Mushrooms",399,253,63.4
+"Scoops! Tortilla Chips",398,224,56.3
+"Organic Mixed Vegetables",398,231,58.0
+"Cheddar Bunnies Snack Crackers",397,210,52.9
+"Fresh CA Grown Eggs",397,343,86.4
+"Original Rice Pilaf Mix",397,223,56.2

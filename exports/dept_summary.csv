@@ -1,0 +1,22 @@
+department,items_sold,reordered_items,reorder_pct
+produce,409087,271886,66.5
+dairy eggs,217051,146502,67.5
+snacks,118862,69102,58.1
+beverages,114046,75060,65.8
+frozen,100426,56168,55.9
+pantry,81242,29498,36.3
+bakery,48394,30692,63.4
+canned goods,46799,22782,48.7
+deli,44291,27367,61.8
+dry goods pasta,38713,18885,48.8
+household,35986,15372,42.7
+meat seafood,30307,17907,59.1
+breakfast,29500,16864,57.2
+personal care,21570,7271,33.7
+babies,14941,8084,54.1
+international,11902,4522,38
+missing,8251,3148,38.2
+alcohol,5598,3397,60.7
+pets,4497,2834,63
+other,1795,697,38.8
+bulk,1359,786,57.8

@@ -1,0 +1,64 @@
+department,product_name,cnt,rnk
+alcohol,"Sauvignon Blanc",295,1
+alcohol,"Cabernet Sauvignon",237,2
+alcohol,Beer,224,3
+babies,"Baby Food Stage 2 Blueberry Pear & Purple Carrot",310,1
+babies,"Spinach Peas & Pear Stage 2 Baby Food",268,2
+babies,"Gluten Free SpongeBob Spinach Littles",259,3
+bakery,"100% Whole Wheat Bread",2298,1
+bakery,"Organic Bread with 21 Whole Grains",938,2
+bakery,"Sourdough Bread",738,3
+beverages,"Sparkling Water Grapefruit",3359,1
+beverages,"Spring Water",2225,2
+beverages,"Lime Sparkling Water",1966,3
+breakfast,"Honey Nut Cheerios",1218,1
+breakfast,"Organic Old Fashioned Rolled Oats",747,2
+breakfast,"Raisin Bran Cereal",600,3
+bulk,"Dried Mango",446,1
+bulk,"Organic Rolled Oats",259,2
+bulk,"Organic Black Mission Figs",125,3
+"canned goods","Organic Black Beans",1576,1
+"canned goods","No Salt Added Black Beans",1250,2
+"canned goods","Organic Garbanzo Beans",1141,3
+"dairy eggs","Organic Whole Milk",4908,1
+"dairy eggs","Organic Half & Half",2646,2
+"dairy eggs","Half & Half",2424,3
+deli,"Original Hummus",2858,1
+deli,"Uncured Genoa Salami",1788,2
+deli,"Organic Extra Firm Tofu",1186,3
+"dry goods pasta","Organic Tomato Basil Pasta Sauce",772,1
+"dry goods pasta","Marinara Sauce",754,2
+"dry goods pasta","Basil Pesto",699,3
+frozen,Blueberries,2323,1
+frozen,"Organic Broccoli Florets",1361,2
+frozen,"Organic Whole Strawberries",1213,3
+household,"100% Recycled Paper Towels",1183,1
+household,"Sustainably Soft Bath Tissue",821,2
+household,"Aluminum Foil",407,3
+international,"Taco Seasoning",405,1
+international,"Organic Sea Salt Roasted Seaweed Snacks",345,2
+international,"New Mexico Taco Skillet Sauce For Chicken",224,3
+"meat seafood","Boneless Skinless Chicken Breasts",2088,1
+"meat seafood","Ground Turkey Breast",958,2
+"meat seafood","Boneless Skinless Chicken Breast",943,3
+missing,"Organic Riced Cauliflower",823,1
+missing,"Peanut Butter Ice Cream Cup",261,2
+missing,"Organic Celery Bunch",200,3
+other,"Roasted Almond Butter",174,1
+other,"Light CocoWhip! Coconut Whipped Topping",86,2
+other,"Roasted Unsalted Almonds",62,3
+pantry,"Extra Virgin Olive Oil",2068,1
+pantry,"Creamy Peanut Butter",991,2
+pantry,"Creamy Almond Butter",850,3
+"personal care","Cotton Swabs",258,1
+"personal care","Lavender Hand Soap",258,1
+"personal care","Lemon Verbena Hand Soap",191,3
+pets,"Double Duty Advanced Odor Control Clumping Cat Litter",84,1
+pets,"24/7 Performance Cat Litter",76,2
+pets,"Instant Action Cat Litter",73,3
+produce,Banana,18726,1
+produce,"Bag of Organic Bananas",15480,2
+produce,"Organic Strawberries",10894,3
+snacks,"Lightly Salted Baked Snap Pea Crisps",991,1
+snacks,"Pretzel Crisps Original Deli Style Pretzel Crackers",753,2
+snacks,"Sea Salt Pita Chips",707,3
