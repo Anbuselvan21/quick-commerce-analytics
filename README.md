@@ -1,1 +1,1 @@
-# quick-commerce-analytics
+# Quick-Commerce-Analytics
